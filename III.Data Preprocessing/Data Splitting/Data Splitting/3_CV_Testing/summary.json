@@ -1,0 +1,38 @@
+{
+  "method": "Cross-Validation-Testing",
+  "input": "G:\\code\\github\\Data Splitting\\DATA.xlsx",
+  "rows_total": 364,
+  "rows_train_total": 291,
+  "rows_test": 73,
+  "k": 5,
+  "seed": 42,
+  "target": null,
+  "stratified": false,
+  "folds": [
+    {
+      "fold": 1,
+      "train_rows": 232,
+      "valid_rows": 59
+    },
+    {
+      "fold": 2,
+      "train_rows": 233,
+      "valid_rows": 58
+    },
+    {
+      "fold": 3,
+      "train_rows": 233,
+      "valid_rows": 58
+    },
+    {
+      "fold": 4,
+      "train_rows": 233,
+      "valid_rows": 58
+    },
+    {
+      "fold": 5,
+      "train_rows": 233,
+      "valid_rows": 58
+    }
+  ]
+}

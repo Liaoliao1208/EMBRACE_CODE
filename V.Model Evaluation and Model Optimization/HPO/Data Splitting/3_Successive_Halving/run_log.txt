@@ -1,0 +1,17 @@
+[2025-11-01 11:46:33] 脚本启动：3_Successive_Halving
+[2025-11-01 11:46:33] 运行参数：{'input': 'DATA.xlsx', 'sheet': None, 'target': None, 'model': 'rf', 'scoring': 'r2', 'cv': 5, 'factor': 3, 'n_jobs': -1, 'random_state': 42}
+[2025-11-01 11:46:33] ✅ 数据加载成功：X=(364, 8), y=(364,)
+[2025-11-01 11:46:33] ✅ 模型选择：RandomForestRegressor
+[2025-11-01 11:46:49] 脚本启动：3_Successive_Halving
+[2025-11-01 11:46:49] 运行参数：{'input': 'DATA.xlsx', 'sheet': None, 'target': None, 'model': 'rf', 'scoring': 'r2', 'cv': 5, 'factor': 3, 'n_jobs': -1, 'random_state': 42}
+[2025-11-01 11:46:49] ✅ 数据加载成功：X=(364, 8), y=(364,)
+[2025-11-01 11:46:49] ✅ 模型选择：RandomForestRegressor
+[2025-11-01 12:01:44] 脚本启动：3_Successive_Halving
+[2025-11-01 12:01:44] 运行参数：{'input': 'DATA.xlsx', 'sheet': None, 'target': None, 'model': 'rf', 'scoring': 'r2', 'cv': 5, 'factor': 3, 'n_jobs': -1, 'random_state': 42}
+[2025-11-01 12:01:45] ✅ 数据加载完成：X=(364, 8), y=(364,)
+[2025-11-01 12:01:45] ✅ 模型选择：RandomForestRegressor
+[2025-11-01 12:01:45] 参数组合数（网格维度）：11
+[2025-11-01 12:01:58] ✅ Successive Halving 搜索完成！
+[2025-11-01 12:01:58] 最优参数: {'max_depth': 18, 'min_samples_split': 2, 'n_estimators': 200}
+[2025-11-01 12:01:58] 最优评分 (r2): 0.989334
+[2025-11-01 12:01:58] 最优模型保存路径：Data Splitting\3_Successive_Halving\best_model.pkl

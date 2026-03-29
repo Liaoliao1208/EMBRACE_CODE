@@ -1,0 +1,18 @@
+{
+  "method": "(Pre-)Training-Validation-Testing",
+  "input": "G:\\code\\github\\Data Splitting\\DATA.xlsx",
+  "rows_total": 364,
+  "rows_pretrain": 0,
+  "rows_train": 254,
+  "rows_val": 55,
+  "rows_test": 55,
+  "ratios": {
+    "pretrain": 0.0,
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "seed": 42,
+  "target": null,
+  "stratified": false
+}

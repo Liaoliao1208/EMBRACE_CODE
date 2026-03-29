@@ -1,0 +1,16 @@
+[2025-11-01 11:46:20] 脚本启动：2_Random_Search
+[2025-11-01 11:46:20] 运行参数：{'input': 'DATA.xlsx', 'sheet': None, 'target': None, 'model': 'rf', 'scoring': 'r2', 'cv': 5, 'n_iter': 60, 'n_jobs': -1, 'random_state': 42}
+[2025-11-01 11:46:20] ✅ 数据加载完成：X=(364, 8), y=(364,)
+[2025-11-01 11:46:20] ✅ 模型选择：RandomForestRegressor；随机抽样 60 组
+[2025-11-01 11:46:26] ✅ 随机搜索完成
+[2025-11-01 11:46:26] 最优参数: {'max_depth': 19, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 13, 'n_estimators': 709}
+[2025-11-01 11:46:26] 最优评分 (r2): 0.975072
+[2025-11-01 11:46:26] 最优模型保存路径：Data Splitting\2_Random_Search\best_model.pkl
+[2025-11-01 11:46:40] 脚本启动：2_Random_Search
+[2025-11-01 11:46:40] 运行参数：{'input': 'DATA.xlsx', 'sheet': None, 'target': None, 'model': 'rf', 'scoring': 'r2', 'cv': 5, 'n_iter': 60, 'n_jobs': -1, 'random_state': 42}
+[2025-11-01 11:46:41] ✅ 数据加载完成：X=(364, 8), y=(364,)
+[2025-11-01 11:46:41] ✅ 模型选择：RandomForestRegressor；随机抽样 60 组
+[2025-11-01 11:46:46] ✅ 随机搜索完成
+[2025-11-01 11:46:46] 最优参数: {'max_depth': 19, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 13, 'n_estimators': 709}
+[2025-11-01 11:46:46] 最优评分 (r2): 0.975072
+[2025-11-01 11:46:46] 最优模型保存路径：Data Splitting\2_Random_Search\best_model.pkl

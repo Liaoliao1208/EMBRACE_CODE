@@ -1,0 +1,12 @@
+[2025-11-01 12:18:25] 脚本启动：4_Bayesian_Optuna
+[2025-11-01 12:18:25] 运行参数：{'input': 'DATA.xlsx', 'sheet': None, 'target': None, 'model': 'rf', 'scoring': 'r2', 'cv': 5, 'n_trials': 80, 'n_jobs': -1, 'random_state': 42}
+[2025-11-01 12:18:26] ✅ 数据加载成功：X=(364, 8), y=(364,)
+[2025-11-01 12:18:26] 开始 Optuna 搜索：n_trials=80, 模型=rf
+[2025-11-01 12:34:39] 脚本启动：4_Bayesian_Optuna
+[2025-11-01 12:34:39] 运行参数：{'input': 'DATA.xlsx', 'sheet': None, 'target': None, 'model': 'rf', 'scoring': 'r2', 'cv': 5, 'n_trials': 80, 'n_jobs': -1, 'random_state': 42}
+[2025-11-01 12:34:40] ✅ 数据加载成功：X=(364, 8), y=(364,)
+[2025-11-01 12:34:40] 开始 Optuna 搜索：n_trials=80, 模型=rf
+[2025-11-01 12:35:35] ✅ 最优得分 (r2)=0.989125
+[2025-11-01 12:35:35] ✅ 最优参数: {'n_estimators': 899, 'max_depth': 11, 'min_samples_split': 2, 'min_samples_leaf': 1, 'max_features': None}
+[2025-11-01 12:35:36] ✅ 贝叶斯优化完成！
+[2025-11-01 12:35:36] 最优模型保存路径：Data Splitting\4_Bayesian_Optuna\best_model.pkl

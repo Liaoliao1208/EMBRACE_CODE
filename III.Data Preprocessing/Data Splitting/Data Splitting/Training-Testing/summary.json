@@ -1,0 +1,11 @@
+{
+  "method": "Training-Testing",
+  "input": "G:\\code\\github\\Data Splitting\\DATA.xlsx",
+  "rows_total": 364,
+  "rows_train": 291,
+  "rows_test": 73,
+  "test_size": 0.2,
+  "seed": 42,
+  "target": null,
+  "stratified": false
+}

@@ -1,0 +1,9 @@
+{
+  "method": "Simple Random",
+  "input": "G:\\code\\github\\Data Splitting\\DATA.xlsx",
+  "rows_total": 364,
+  "rows_sample": 73,
+  "rows_remainder": 291,
+  "sample_frac": 0.2,
+  "seed": 42
+}

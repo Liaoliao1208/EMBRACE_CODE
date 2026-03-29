@@ -1,0 +1,9 @@
+脚本名Script Name	默认输入模板Default input template	功能摘要Function Summary	输出文件夹Output folder
+1_Set_Goal_Performance.py	DATA.xlsx	检查目标性能是否达标Check if the target performance meets the standards	Data Splitting/1_Set_Goal_Performance/
+2_Specify_Evaluation_Metrics.py	DATA.xlsx / DATA_prob.xlsx	输出多项指标（R²、RMSE、Acc、F1、AUC 等）Output multiple metrics (R², RMSE, Acc, F1, AUC, etc.)	Data Splitting/2_Specify_Evaluation_Metrics/
+3_Studied_Underfitting_Issue.py	DATA_train_test.xlsx	检测欠拟合Detect underfitting	Data Splitting/3_Studied_Underfitting_Issue/
+4_Studied_Overfitting_Issue.py	DATA_train_test.xlsx	检测过拟合Check for overfitting	Data Splitting/4_Studied_Overfitting_Issue/
+5_Final_Evaluation_On_Test_Data.py	DATA_train_test.xlsx	输出测试集最终指标Output final test set metrics	Data Splitting/5_Final_Evaluation_On_Test_Data/
+6_Weighted_Metrics_For_Imbalanced.py	DATA_imbalanced.xlsx	计算加权分类指标Calculate weighted classification metrics	Data Splitting/6_Weighted_Metrics_For_Imbalanced/
+7_ML_Outperformed_Statistical.py	DATA_compare.xlsx	判断 ML 是否显著优于统计方法Determine if ML is significantly superior to statistical methods	Data Splitting/7_ML_Outperformed_Statistical/
+8_Statistical_Similar_or_Better_Than_ML.py	DATA_compare.xlsx	判断统计方法是否相似或更好Determine if the statistical methods are similar or better	Data Splitting/8_Statistical_Similar_or_Better_Than_ML/
